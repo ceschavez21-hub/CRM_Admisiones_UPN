@@ -1,0 +1,14 @@
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\bin\Debug\net10.0\CRM_Admisiones_UPN.exe
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\bin\Debug\net10.0\CRM_Admisiones_UPN.deps.json
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\bin\Debug\net10.0\CRM_Admisiones_UPN.runtimeconfig.json
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\bin\Debug\net10.0\CRM_Admisiones_UPN.dll
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\bin\Debug\net10.0\CRM_Admisiones_UPN.pdb
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\obj\Debug\net10.0\CRM_Admisiones_UPN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\obj\Debug\net10.0\CRM_Admisiones_UPN.AssemblyInfoInputs.cache
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\obj\Debug\net10.0\CRM_Admisiones_UPN.AssemblyInfo.cs
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\obj\Debug\net10.0\CRM_Admisiones_UPN.csproj.CoreCompileInputs.cache
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\obj\Debug\net10.0\CRM_Admisiones_UPN.dll
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\obj\Debug\net10.0\refint\CRM_Admisiones_UPN.dll
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\obj\Debug\net10.0\CRM_Admisiones_UPN.pdb
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\obj\Debug\net10.0\CRM_Admisiones_UPN.genruntimeconfig.cache
+C:\Users\cesch\Documents\CESAR DOCUMENTOS\ING SISTEMAS\TÉCNICAS DE PROGRAM.ORIE. OBJ. - 226513.10723 (Remoto)\CRM_Admisiones_UPN\CRM_Admisiones_UPN\obj\Debug\net10.0\ref\CRM_Admisiones_UPN.dll
